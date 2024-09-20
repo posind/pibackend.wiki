@@ -1,3 +1,10 @@
+Alur dari chatbot:
+1. User yang baru pertama chat maka akan di daftarkan ke collection session dan disediakan menu utama(keyword menu) dari collection menu, dimana akan disimpan tafsir setiap nomor yang diambil dari collection menu
+
+![image](https://github.com/user-attachments/assets/8fc0767e-80a6-4716-959e-d6f46b0286a0)
+
+
+## Menu
 Pertama bikin collection menu dan isi dulu menu disana. Kemudian struktur menu contoh nya sebagai berikut:
 
 ```json
