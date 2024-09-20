@@ -1,5 +1,32 @@
 Modul terletak pada folder mod yang diatur oleh file modcaller.go
 
+Buat api get(url/phonenumber) untuk mengecek kontak helpdesk dari user dengan response:
+```json
+{
+  "success": true,
+  "data": {
+    "fullname": "John Doe",
+    "province": "Central Java",
+    "regency": "Semarang",
+    "district": "Banyumanik",
+    "village": "Ngesrep",
+    "contact_admin_regency": [
+      {
+        "fullname": "Admin Regency",
+        "phone": "+628123456789"
+      }
+    ],
+    "contact_admin_province": [
+      {
+        "fullname": "Admin Province",
+        "phone": "+628987654321"
+      }
+    ]
+  }
+}
+
+```
+
 # Helpdesk(bantuan admin)
 Merupakan modul inti dari chatbot dengan nama modcaller helpdesk dengan memanggil fungsi HelpdeskPDLMS. alurnya
 1. Cek apakah tiket sudah tutup atau belum
