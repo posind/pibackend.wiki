@@ -10,5 +10,6 @@ Merupakan modul inti dari chatbot dengan nama modcaller helpdesk dengan memanggi
 6. jika arraynya ada adminnya maka lanjut ke start session hub
 7. pesan ke admin,pesan ke user,inject menu session untuk menutup tiket
 
-## Penjelasan Fungsi
-1. UserNotFound: Jika user tidak terdaftar maka check session dulu menu.CheckSession(Pesan.Phone_number, db) dan mengeluarkan list operator pusat dengan memanggil fungsi : menu.GetMenuFromKeywordAndSetSession("adminpusat", Sesdoc, db)
+## UserNotFound
+1. Jika user tidak terdaftar maka check session dulu menu.CheckSession(Pesan.Phone_number, db) 
+2. Mengeluarkan list operator pusat dengan memanggil fungsi : menu.GetMenuFromKeywordAndSetSession("adminpusat", Sesdoc, db)
