@@ -3,6 +3,9 @@ Alur dari chatbot:
 
 ![image](https://github.com/user-attachments/assets/8fc0767e-80a6-4716-959e-d6f46b0286a0)
 
+2. Jika keyword ada di menu maka akan keluar menu dan akan menset session nomor menu
+3. Jika keyword tidak ada di menu maka akam masuk ke module dan menjalankan balasan module
+4. Jika module tidak ada makan akan mencari di colection faq dengan tingkat nilai jaro wrinker 0.9(set di kode)
 
 ## Menu
 Pertama bikin collection menu dan isi dulu menu disana. Kemudian struktur menu contoh nya sebagai berikut:
