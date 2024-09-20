@@ -1,6 +1,6 @@
 Modul terletak pada folder mod yang diatur oleh file modcaller.go
 
-Buat api get(url/phonenumber) untuk mengecek kontak helpdesk dari user dengan response:
+Buat api get(url/phonenumber) dengan header `token` untuk mengecek kontak helpdesk dari user dengan response:
 ```json
 {
   "success": true,
