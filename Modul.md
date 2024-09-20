@@ -1,6 +1,6 @@
 Modul terletak pada folder mod yang diatur oleh file modcaller.go
 
-# Helpdesk
+# Helpdesk(bantuan admin)
 Merupakan modul inti dari chatbot dengan nama modcaller helpdesk dengan memanggil fungsi HelpdeskPDLMS. alurnya
 1. Cek apakah tiket sudah tutup atau belum
 2. jikaada yang belum closed, lanjutkan sesi hub. pesan ke user,inject menu session untuk menutup tiket.
@@ -13,3 +13,10 @@ Merupakan modul inti dari chatbot dengan nama modcaller helpdesk dengan memanggi
 ## UserNotFound
 1. Jika user tidak terdaftar maka check session dulu menu.CheckSession(Pesan.Phone_number, db) 
 2. Mengeluarkan list operator pusat dengan memanggil fungsi : menu.GetMenuFromKeywordAndSetSession("adminpusat", Sesdoc, db)
+
+## AdminNotFoundWithProvinsi
+Jika user terdaftar tapi belum ada operator provinsi maka akan mengeluarkan list operator pusat yang ditugaskan untuk provinsi tersebut
+1. tambah lojik query ke provinsi
+2. insert ke database dan set hub session
+3. inject menu session untuk menutup tiket
+
