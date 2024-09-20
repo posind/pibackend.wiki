@@ -7,7 +7,7 @@ Alur dari chatbot:
 3. Jika keyword tidak ada di menu maka akam masuk ke module dan menjalankan balasan module
 4. Jika module tidak ada makan akan mencari di colection faq dengan tingkat nilai jaro wrinker 0.9(set di kode)
 
-## Menu
+# Menu
 Pertama bikin collection menu dan isi dulu menu disana. Kemudian struktur menu contoh nya sebagai berikut:
 
 ```json
