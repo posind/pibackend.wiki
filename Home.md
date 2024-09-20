@@ -60,4 +60,5 @@ Pertama bikin collection menu dan isi dulu menu disana. Kemudian struktur menu c
 
 ![image](https://github.com/user-attachments/assets/d10c0036-d57f-47da-a444-530fed8d4757)
 
-
+Keterangan :
+* XXX : akan di replace nama
