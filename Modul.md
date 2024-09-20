@@ -51,7 +51,8 @@ Jika user terdaftar tapi belum ada operator provinsi maka akan mengeluarkan list
 penugasan helpdeskpusat jika user belum terdaftar, ini limpahan dari pilihan func UserNotFound. 
 Modul dispatch ke admin pusat dengan pilihan regional, modcaller fungsi : helpdesk.HelpdeskPusat(Profile, Pesan, db)
 
-1. GetPrefillMessage("adminbantuanadmin", db) pesan untuk admin
-2. GetPrefillMessage("userbantuanadmin", db) pesan untuk user
-3. insert ke database dan set hub session
-4. inject menu session untuk menutup tiket
+1. GetOperatorFromSection(Pesan.Message, db)
+2. GetPrefillMessage("adminbantuanadmin", db) pesan untuk admin
+3. GetPrefillMessage("userbantuanadmin", db) pesan untuk user
+4. insert ke database dan set hub session
+5. inject menu session untuk menutup tiket
